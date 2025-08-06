@@ -1,0 +1,54 @@
+.sliderContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.imageBox {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 1rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.imageWrapper {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.description {
+  max-width: 800px;
+  text-align: center;
+
+  h2 {
+    font-size: 2.5rem;
+    color: #006c6c;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    font-size: 1.2rem;
+    color: #333;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 768px) {
+  .imageBox {
+    height: 250px;
+  }
+
+  .description h2 {
+    font-size: 2rem;
+  }
+
+  .description p {
+    font-size: 1rem;
+  }
+}

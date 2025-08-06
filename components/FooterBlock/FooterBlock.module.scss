@@ -1,0 +1,30 @@
+/* components/Footer.module.scss */
+.footer {
+  background-color: #043927;
+  color: #ffffff;
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+  z-index: 10;
+
+  p {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+  }
+
+  .downloadBtn {
+    background-color: #ffffff;
+    color: #043927;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background-color: #0f3c2d;
+      color: #ffffff;
+    }
+  }
+}

@@ -1,0 +1,16 @@
+
+
+$primary-color: #1abc9c;
+
+body {
+  background-color: $primary-color;
+  font-family: Arial, sans-serif;
+
+  h1 {
+    color: white;
+    text-shadow: 2px 2px #000;
+  }
+}
+@import 'variable';
+// @import 'header';
+// @import 'footer';
