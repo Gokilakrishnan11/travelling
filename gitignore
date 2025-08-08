@@ -4,4 +4,7 @@ node_modules
 .DS_Store
 out
 *.log
+<<<<<<< HEAD
 
+=======
+>>>>>>> 5fd9f67 (Initial commit of Kerala Tourism site)
